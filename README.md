@@ -1,7 +1,7 @@
 <h1 align="center">Halo 👋, I'm Tung Nguyen Thanh</h1>
 <h3 align="center">A passionate software engineer from Ha Noi</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tungcbh&label=Profile%20views&color=0e75b6&style=flat" alt="tungcbh" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=nttung42&label=Profile%20views&color=0e75b6&style=flat" alt="nttung42" /> </p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tungcbh&show_icons=true&locale=en" alt="tungcbh" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tungcbh&" alt="tungcbh" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nttung42&show_icons=true&locale=en" alt="nttung42" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nttung42&" alt="nttung42" />
 </p>
 
